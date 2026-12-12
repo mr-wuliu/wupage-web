@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gupdate xmlns="http://www.google.com/update2/response" protocol="2.0">
   <app appid="fgeedjpifhmkdehbgdmngbehdfcflblc">
-    <updatecheck codebase="https://github.com/mr-wuliu/wupage/releases/download/v1.26.0/wupage-1.26.0-chromium.crx" version="1.26.0" prodversionmin="120.0.0.0" hash_sha256="2d86b3808134860b84f848a8b5149442f1f0bbdba7a3d4174b8deea5f72ac1c5" size="4881702" />
+    <updatecheck codebase="https://github.com/mr-wuliu/wupage/releases/download/v1.27.0/wupage-1.27.0-chromium.crx" version="1.27.0" prodversionmin="120.0.0.0" hash_sha256="ca5138150dac5dc8996b2bb5114b05cde4ed4a27f7cc7183a978cd141138c9a2" size="4905810" />
   </app>
 </gupdate>
